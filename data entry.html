@@ -1,0 +1,1016 @@
+
+            font-family: 'Orbitron', sans-serif;
+            padding: 10px 25px;<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Laxmi Electronics & Electric | Secure Digital Terminal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --bg-deep: #050811;
+            --neon-glow: #00ff9f;
+            --cyber-cyan: #00d8ff;
+            --glass-core: rgba(10, 20, 38, 0.7);
+            --neon-text-shadow: 0 0 10px rgba(0, 255, 159, 0.6);
+            --danger-glow: #ff0055;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Rajdhani', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-deep);
+            background-image: 
+                radial-gradient(at 80% 10%, rgba(0, 216, 255, 0.15) 0px, transparent 50%),
+                radial-gradient(at 10% 90%, rgba(0, 255, 159, 0.12) 0px, transparent 50%);
+            color: #f1f5f9;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        header {
+            background: linear-gradient(180deg, rgba(8, 14, 28, 0.95) 0%, rgba(5, 8, 17, 0.7) 100%);
+            backdrop-filter: blur(20px);
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 2px solid var(--neon-glow);
+            box-shadow: 0 0 25px rgba(0, 255, 159, 0.2);
+            position: relative;
+        }
+
+        header h1 {
+            font-family: 'Orbitron', sans-serif;
+            color: #fff;
+            font-size: 2.8rem;
+            font-weight: 900;
+            letter-spacing: 3px;
+            text-shadow: 0 0 10px var(--cyber-cyan), 0 0 20px rgba(0, 216, 255, 0.4);
+            margin-bottom: 5px;
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            color: var(--neon-glow);
+            font-weight: 700;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            text-shadow: var(--neon-text-shadow);
+            margin-bottom: 20px;
+        }
+
+        .system-profile {
+            max-width: 850px;
+            margin: 15px auto;
+            background: var(--glass-core);
+            border: 1px solid rgba(0, 255, 159, 0.2);
+            padding: 20px;
+            border-radius: 6px;
+            font-size: 1.05rem;
+            line-height: 1.6;
+            clip-path: polygon(0 0, 96% 0, 100% 25%, 100% 100%, 4% 100%, 0 75%);
+        }
+
+        .system-profile strong {
+            color: var(--cyber-cyan);
+            font-family: 'Orbitron', sans-serif;
+        }
+
+        .control-panel-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: transparent;
+            color: var(--neon-glow);
+            border: 1px dashed var(--neon-glow);
+            padding: 12px 25px;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 0.95rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            cursor: pointer;
+            border-radius: 4px;
+            margin-top: 15px;
+            transition: all 0.3s ease;
+        }
+
+        .control-panel-btn:hover {
+            background: rgba(0, 255, 159, 0.1);
+            box-shadow: 0 0 15px rgba(0, 255, 159, 0.3);
+            transform: translateY(-2px);
+        }
+
+        .search-wrapper {
+            max-width: 500px;
+            margin: 30px auto 10px auto;
+            position: relative;
+            padding: 0 20px;
+        }
+
+        .search-bar {
+            width: 100%;
+            background: rgba(4, 7, 15, 0.8);
+            border: 1px solid var(--cyber-cyan);
+            padding: 12px 20px 12px 45px;
+            color: #fff;
+            font-size: 1.1rem;
+            border-radius: 25px;
+            outline: none;
+            transition: all 0.3s;
+        }
+
+        .search-bar:focus {
+            box-shadow: 0 0 15px rgba(0, 216, 255, 0.4);
+            border-color: var(--neon-glow);
+        }
+
+        .search-wrapper i {
+            position: absolute;
+            left: 35px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--cyber-cyan);
+        }
+
+        .tabs-cluster {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .tech-tab {
+            background: transparent;
+            color: #fff;
+            border: 1px solid var(--cyber-cyan);
+            font-size: 0.9rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .tech-tab.active, .tech-tab:hover {
+            background: rgba(0, 255, 159, 0.1);
+            color: var(--neon-glow);
+            border-color: var(--neon-glow);
+            box-shadow: 0 0 12px rgba(0, 255, 159, 0.3);
+        }
+
+        .grid-container {
+            max-width: 1200px;
+            margin: 0 auto 60px auto;
+            padding: 0 20px;
+        }
+
+        .catalog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .cyber-card {
+            background: var(--glass-core);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 8px;
+            overflow: hidden;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+
+        .cyber-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--neon-glow);
+            box-shadow: 0 8px 20px rgba(0, 255, 159, 0.15);
+        }
+
+        .img-viewport {
+            position: relative;
+            width: 100%;
+            height: 240px;
+            overflow: hidden;
+            background: #0b0f19;
+        }
+
+        .slider-rail {
+            display: flex;
+            width: 200%;
+            height: 100%;
+            transition: transform 0.5s ease-in-out;
+        }
+
+        .slider-rail img {
+            width: 50%;
+            height: 100%;
+            object-fit: contain;
+            padding: 12px;
+        }
+
+        .cyber-card:hover .slider-rail {
+            transform: translateX(-50%);
+        }
+
+        .cyber-card::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: var(--neon-glow);
+            box-shadow: 0 0 8px var(--neon-glow);
+            opacity: 0;
+            z-index: 5;
+        }
+
+        .cyber-card:hover::after {
+            animation: scanningLine 2s linear infinite;
+            opacity: 1;
+        }
+
+        @keyframes scanningLine {
+            0% { top: 0; }
+            50% { top: 240px; }
+            100% { top: 0; }
+        }
+
+        .panel-body {
+            padding: 20px;
+            background: rgba(6, 10, 22, 0.9);
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .item-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: #fff;
+            margin-bottom: 8px;
+        }
+
+        .item-cost {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.35rem;
+            color: var(--neon-glow);
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .whatsapp-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            width: 100%;
+            background: transparent;
+            color: var(--cyber-cyan);
+            border: 1px solid var(--cyber-cyan);
+            padding: 10px;
+            font-weight: bold;
+            text-transform: uppercase;
+            text-decoration: none;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+            transition: all 0.3s;
+            margin-bottom: 8px;
+        }
+
+        .whatsapp-btn:hover {
+            background: var(--cyber-cyan);
+            color: #000;
+            box-shadow: 0 0 10px var(--cyber-cyan);
+        }
+
+        .delete-btn {
+            background: rgba(255, 0, 85, 0.1);
+            color: var(--danger-glow);
+            border: 1px solid var(--danger-glow);
+            padding: 8px;
+            text-transform: uppercase;
+            font-weight: bold;
+            font-size: 0.8rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+        }
+
+        .delete-btn:hover {
+            background: var(--danger-glow);
+            color: #fff;
+            box-shadow: 0 0 10px var(--danger-glow);
+        }
+
+        .admin-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(4, 6, 12, 0.95);
+            z-index: 100;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            overflow-y: auto;
+        }
+
+        .modal-content {
+            background: var(--bg-deep);
+            border: 2px solid var(--neon-glow);
+            box-shadow: 0 0 30px rgba(0, 255, 159, 0.3);
+            max-width: 650px;
+            width: 100%;
+            border-radius: 8px;
+            padding: 30px;
+            position: relative;
+            max-height: 90vh;
+            overflow-y: auto;
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            font-size: 1.8rem;
+            color: var(--danger-glow);
+            cursor: pointer;
+            transition: color 0.3s;
+        }
+
+        .modal-title {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.6rem;
+            color: var(--neon-glow);
+            text-shadow: var(--neon-text-shadow);
+            margin-bottom: 25px;
+            border-bottom: 1px solid rgba(0, 255, 159, 0.2);
+            padding-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .input-group {
+            margin-bottom: 20px;
+        }
+
+        .input-group label {
+            display: block;
+            color: var(--cyber-cyan);
+            font-weight: 600;
+            font-size: 0.95rem;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+        }
+
+        .input-control {
+            width: 100%;
+            background: rgba(10, 20, 38, 0.8);
+            border: 1px solid rgba(0, 216, 255, 0.3);
+            color: #fff;
+            padding: 12px 15px;
+            font-size: 1rem;
+            border-radius: 4px;
+            outline: none;
+            transition: all 0.3s;
+        }
+
+        .input-control:focus {
+            border-color: var(--neon-glow);
+            box-shadow: 0 0 10px rgba(0, 255, 159, 0.2);
+        }
+
+        .paste-zone {
+            border: 2px dashed rgba(0, 216, 255, 0.4);
+            background: rgba(10, 20, 38, 0.5);
+            padding: 20px;
+            text-align: center;
+            cursor: pointer;
+            border-radius: 4px;
+            position: relative;
+            transition: all 0.3s;
+            margin-bottom: 10px;
+        }
+
+        .paste-zone:hover, .paste-zone.dragover {
+            border-color: var(--neon-glow);
+            background: rgba(0, 255, 159, 0.05);
+            box-shadow: 0 0 10px rgba(0, 255, 159, 0.1);
+        }
+
+        .paste-zone p {
+            font-size: 0.9rem;
+            color: #94a3b8;
+        }
+
+        .paste-zone strong {
+            color: var(--cyber-cyan);
+        }
+
+        .paste-preview {
+            max-height: 120px;
+            max-width: 100%;
+            object-fit: contain;
+            margin-top: 10px;
+            display: none;
+            border: 1px solid rgba(0, 255, 159, 0.3);
+            padding: 4px;
+            background: #080e1c;
+        }
+
+        .btn-submit {
+            width: 100%;
+            background: var(--neon-glow);
+            color: #050811;
+            font-family: 'Orbitron', sans-serif;
+            font-weight: 900;
+            font-size: 1.1rem;
+            padding: 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            text-transform: uppercase;
+            transition: all 0.3s;
+        }
+
+        .btn-submit:hover {
+            box-shadow: 0 0 20px var(--neon-glow);
+            transform: translateY(-2px);
+        }
+
+        /* Toast notifications system */
+        .toast-container {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1000;
+        }
+
+        .toast-card {
+            background: rgba(10, 20, 38, 0.95);
+            border-left: 4px solid var(--neon-glow);
+            color: #fff;
+            padding: 15px 25px;
+            border-radius: 4px;
+            margin-top: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            animation: slideIn 0.3s ease-out;
+        }
+
+        /* Custom Modal for Elegant Action Verifications */
+        .confirm-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(4, 6, 12, 0.9);
+            z-index: 200;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .confirm-card {
+            background: var(--bg-deep);
+            border: 2px solid var(--danger-glow);
+            box-shadow: 0 0 25px rgba(255, 0, 85, 0.2);
+            max-width: 400px;
+            width: 100%;
+            border-radius: 8px;
+            padding: 25px;
+            text-align: center;
+        }
+
+        .confirm-btn-group {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .confirm-btn {
+            padding: 10px 20px;
+            border-radius: 4px;
+            font-weight: bold;
+            cursor: pointer;
+            border: none;
+            text-transform: uppercase;
+        }
+
+        .confirm-yes {
+            background: var(--danger-glow);
+            color: white;
+        }
+
+        .confirm-no {
+            background: #334155;
+            color: white;
+        }
+
+        @keyframes slideIn {
+            from { transform: translateX(100%); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+
+        /* Footer aesthetics */
+        footer {
+            background: #03050a;
+            padding: 45px 20px;
+            border-top: 1px solid rgba(0, 216, 255, 0.2);
+            font-size: 0.95rem;
+        }
+
+        .status-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 35px;
+            max-width: 1100px;
+            margin: 0 auto 25px auto;
+        }
+
+        .status-node i {
+            color: var(--cyber-cyan);
+            margin-right: 8px;
+        }
+
+        .terminal-log {
+            text-align: center;
+            color: #475569;
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+        }
+
+        @media (max-width: 768px) {
+            header h1 { font-size: 1.9rem; }
+            .tech-tab { width: 45%; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="toast-container" id="toast-wrapper"></div>
+
+    <!-- Custom Elegant Deletion Confirmation Modal -->
+    <div class="confirm-modal" id="systemConfirmModal">
+        <div class="confirm-card">
+            <h3 style="color: var(--danger-glow); font-family: 'Orbitron', sans-serif; margin-bottom: 15px;">⚠️ WARNING!</h3>
+            <p id="confirmMessage" style="color: #cbd5e1; margin-bottom: 15px;">Are you sure you want to permanently delete this item?</p>
+            <div class="confirm-btn-group">
+                <button class="confirm-btn confirm-yes" id="btnConfirmYes">Yes, Delete</button>
+                <button class="confirm-btn confirm-no" id="btnConfirmNo">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <h1>NEW LAXMI ELECTRONICS AND ELECTRIC</h1>
+        <div class="tagline">// INVENTORY CONTROL TERMINAL</div>
+        
+        <div class="system-profile">
+            <strong>[ABOUT TRADING INTERFACE]:</strong> Established in 2006, our shop has been proudly serving customers for over two decades. We guarantee the most affordable rates in the entire market—offering premium electronics and electrical products cheaper than anywhere else!
+        </div>
+
+        <button class="control-panel-btn" onclick="openAdminModal()">
+            <i class="fa-solid fa-screwdriver-wrench"></i> Open Admin Ingestion Panel
+        </button>
+    </header>
+
+    <!-- Realtime Search Engine -->
+    <div class="search-wrapper">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="systemSearch" class="search-bar" placeholder="Search appliances in real-time..." onkeyup="processSearch()">
+    </div>
+
+    <!-- Category Core Toggles -->
+    <div class="tabs-cluster">
+        <button class="tech-tab active" onclick="switchCategory('all')">All Hardware</button>
+        <button class="tech-tab" onclick="switchCategory('fridge')">Fridge Compartments</button>
+        <button class="tech-tab" onclick="switchCategory('ac')">AC Units</button>
+        <button class="tech-tab" onclick="switchCategory('tv')">Smart TV</button>
+        <button class="tech-tab" onclick="switchCategory('other')">Other Appliances</button>
+    </div>
+
+    <div class="grid-container">
+        <div class="catalog-grid" id="main-catalog-container"></div>
+    </div>
+
+    <!-- Secure Ingestion Panel Modal -->
+    <div class="admin-modal" id="adminControlCenter">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeAdminModal()">&times;</span>
+            <div class="modal-title">[SECURE DATA INGESTION]</div>
+            
+            <form id="productForm" onsubmit="handleProductInflow(event)">
+                <div class="input-group">
+                    <label>Product Name</label>
+                    <input type="text" id="pName" class="input-control" placeholder="e.g., Whirlpool Double Door Refrigerator" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Price (INR)</label>
+                    <input type="text" id="pPrice" class="input-control" placeholder="e.g., 23,890" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Product Category</label>
+                    <select id="pCategory" class="input-control" required>
+                        <option value="fridge">Fridge Unit</option>
+                        <option value="ac">AC Unit</option>
+                        <option value="tv">Smart TV</option>
+                        <option value="other">Other Appliances</option>
+                    </select>
+                </div>
+
+                <!-- Image Slot 1: Drag, paste or upload -->
+                <div class="input-group">
+                    <label>Image Slot 1 (Default view)</label>
+                    <div class="paste-zone" id="zone1" 
+                         ondragover="handleDragOver(event)" 
+                         ondragleave="handleDragLeave(event)" 
+                         ondrop="handleDrop(event, 'slot1')"
+                         onclick="triggerFileInput('slot1')">
+                        <p><i class="fa-solid fa-cloud-arrow-up fa-2x" style="color: var(--cyber-cyan); margin-bottom: 8px;"></i><br>
+                        Click, Drag & Drop or <strong>Paste (Ctrl+V)</strong> image file.<br>
+                        <span style="font-size:0.8rem; color:#64748b;">Or paste direct image web URL below</span></p>
+                        <img id="preview1" class="paste-preview" alt="Preview 1">
+                    </div>
+                    <input type="file" id="fileInput1" accept="image/*" style="display:none;" onchange="handleFileSelect(event, 'slot1')">
+                    <input type="text" id="pUrl1" class="input-control" placeholder="Alternatively, paste web Image URL here...">
+                </div>
+
+                <!-- Image Slot 2: Drag, paste or upload -->
+                <div class="input-group">
+                    <label>Image Slot 2 (Secondary Angle / Inside View)</label>
+                    <div class="paste-zone" id="zone2" 
+                         ondragover="handleDragOver(event)" 
+                         ondragleave="handleDragLeave(event)" 
+                         ondrop="handleDrop(event, 'slot2')"
+                         onclick="triggerFileInput('slot2')">
+                        <p><i class="fa-solid fa-image-portrait fa-2x" style="color: var(--cyber-cyan); margin-bottom: 8px;"></i><br>
+                        Click, Drag & Drop or <strong>Paste (Ctrl+V)</strong> image file.<br>
+                        <span style="font-size:0.8rem; color:#64748b;">Or paste direct image web URL below</span></p>
+                        <img id="preview2" class="paste-preview" alt="Preview 2">
+                    </div>
+                    <input type="file" id="fileInput2" accept="image/*" style="display:none;" onchange="handleFileSelect(event, 'slot2')">
+                    <input type="text" id="pUrl2" class="input-control" placeholder="Alternatively, paste web Image URL here...">
+                </div>
+
+                <button type="submit" class="btn-submit">
+                    <i class="fa-solid fa-bolt"></i> Commit to Stock Inventory
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <div class="status-grid">
+            <div class="status-node"><i class="fa-solid fa-microchip"></i> LOC: RAILWAY CROSSING, BIKRAMGANJ, ROHTAS, BIHAR - 802212</div>
+            <div class="status-node"><i class="fa-solid fa-phone"></i> CALL: 7004164070, 7061301246</div>
+            <div class="status-node"><i class="fa-solid fa-envelope"></i> EMAIL: nk1100608@gmail.com</div>
+            <div class="status-node"><i class="fa-solid fa-clock"></i> TIMING: 8:00 AM - 6:00 PM</div>
+        </div>
+        <div class="terminal-log">// STATUS: SECURE CLIENT ACCESS ENABLED &copy; 2026</div>
+    </footer>
+
+    <script>
+        const backupInventory = [
+            {
+                id: 1,
+                name: "Whirlpool 265L Double Door Fridge",
+                category: "fridge",
+                price: "23,890",
+                image1: "https://images.unsplash.com/photo-1571175432244-5f0258567aa6?q=80&w=500",
+                image2: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?q=80&w=500"
+            },
+            {
+                id: 2,
+                name: "LG 190L 5-Star Refrigerator",
+                category: "fridge",
+                price: "16,450",
+                image1: "https://images.unsplash.com/photo-1571175432244-5f0258567aa6?q=80&w=500",
+                image2: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?q=80&w=500"
+            },
+            {
+                id: 3,
+                name: "Lloyd 1.5 Ton Inverter AC",
+                category: "ac",
+                price: "33,990",
+                image1: "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?q=80&w=500",
+                image2: "https://images.unsplash.com/photo-1621905252507-b354bc25edac?q=80&w=500"
+            }
+        ];
+
+        let databaseInventory = [];
+        let activeCategory = 'all';
+        let clipboardImages = { slot1: null, slot2: null };
+
+        // Load data on startup
+        function initializeStore() {
+            const stored = localStorage.getItem('laxmi_digital_store');
+            if (stored) {
+                databaseInventory = JSON.parse(stored);
+            } else {
+                databaseInventory = [...backupInventory];
+                localStorage.setItem('laxmi_digital_store', JSON.stringify(databaseInventory));
+            }
+            syncDisplay(databaseInventory);
+        }
+
+        // Custom notification toaster
+        function notifySystem(message) {
+            const container = document.getElementById('toast-wrapper');
+            const card = document.createElement('div');
+            card.className = 'toast-card';
+            card.innerHTML = `<i class="fa-solid fa-triangle-exclamation" style="color: var(--neon-glow)"></i> <span>${message}</span>`;
+            container.appendChild(card);
+            setTimeout(() => {
+                card.style.animation = 'slideIn 0.3s ease-out reverse';
+                setTimeout(() => card.remove(), 300);
+            }, 3000);
+        }
+
+        function syncDisplay(items) {
+            const container = document.getElementById('main-catalog-container');
+            container.innerHTML = '';
+
+            if (items.length === 0) {
+                container.innerHTML = `<div style="grid-column: 1/-1; text-align: center; padding: 40px; color: #64748b; font-size: 1.3rem;">[NO MATCHING COMPONENT FOUND IN STOCK]</div>`;
+                return;
+            }
+
+            items.forEach(item => {
+                const card = document.createElement('div');
+                card.className = 'cyber-card';
+
+                const encodedMsg = encodeURIComponent(`Hello New Laxmi Electronics, I am interested in checking out the stock for: ${item.name} priced at ₹${item.price}/-. Is it available?`);
+                const whatsappUrl = `https://wa.me/917004164070?text=${encodedMsg}`;
+
+                card.innerHTML = `
+                    <div class="img-viewport">
+                        <div class="slider-rail">
+                            <img src="${item.image1}" alt="${item.name}" onerror="this.src='https://placehold.co/400x300/101a30/00ff9f?text=New+Laxmi+Electric'">
+                            <img src="${item.image2}" alt="${item.name} View 2" onerror="this.src='https://placehold.co/400x300/101a30/00ff9f?text=Interior+View'">
+                        </div>
+                    </div>
+                    <div class="panel-body">
+                        <div>
+                            <div class="item-title">${item.name}</div>
+                            <div class="item-cost">₹ ${item.price}/-</div>
+                        </div>
+                        <a href="${whatsappUrl}" target="_blank" class="whatsapp-btn">
+                            <i class="fa-brands fa-whatsapp"></i> Enquire Stock
+                        </a>
+                        <button class="delete-btn" onclick="eraseStockItem(${item.id})">
+                            <i class="fa-solid fa-trash-can"></i> Delete item
+                        </button>
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        // Compresses image down to standard optimized JPEG format to avoid local storage quota limits!
+        function compressAndProcess(file, slot) {
+            if (!file.type.startsWith('image/')) {
+                notifySystem('Invalid file. Please paste/upload images only.');
+                return;
+            }
+
+            const reader = new FileReader();
+            reader.onload = function(event) {
+                const img = new Image();
+                img.onload = function() {
+                    const canvas = document.createElement('canvas');
+                    const MAX_WIDTH = 450;
+                    const MAX_HEIGHT = 450;
+                    let width = img.width;
+                    let height = img.height;
+
+                    if (width > height) {
+                        if (width > MAX_WIDTH) {
+                            height *= MAX_WIDTH / width;
+                            width = MAX_WIDTH;
+                        }
+                    } else {
+                        if (height > MAX_HEIGHT) {
+                            width *= MAX_HEIGHT / height;
+                            height = MAX_HEIGHT;
+                        }
+                    }
+
+                    canvas.width = width;
+                    canvas.height = height;
+                    const ctx = canvas.getContext('2d');
+                    ctx.drawImage(img, 0, 0, width, height);
+
+                    // High efficiency compression parameter at 0.7 quality
+                    const dataUrl = canvas.toDataURL('image/jpeg', 0.7);
+                    
+                    clipboardImages[slot] = dataUrl;
+                    const preview = document.getElementById(slot === 'slot1' ? 'preview1' : 'preview2');
+                    preview.src = dataUrl;
+                    preview.style.display = 'inline-block';
+                    notifySystem(`Image compressed & locked to ${slot === 'slot1' ? 'Slot 1' : 'Slot 2'}!`);
+                };
+                img.src = event.target.result;
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function filterAndRender() {
+            const searchQuery = document.getElementById('systemSearch').value.toLowerCase();
+            
+            const executionList = databaseInventory.filter(item => {
+                const matchCategory = (activeCategory === 'all' || item.category === activeCategory);
+                const matchSearch = item.name.toLowerCase().includes(searchQuery);
+                return matchCategory && matchSearch;
+            });
+
+            syncDisplay(executionList);
+        }
+
+        function switchCategory(cat) {
+            activeCategory = cat;
+            const buttons = document.querySelectorAll('.tech-tab');
+            buttons.forEach(b => b.classList.remove('active'));
+            event.target.classList.add('active');
+            filterAndRender();
+        }
+
+        function processSearch() {
+            filterAndRender();
+        }
+
+        function openAdminModal() {
+            document.getElementById('adminControlCenter').style.display = 'flex';
+        }
+
+        function closeAdminModal() {
+            document.getElementById('adminControlCenter').style.display = 'none';
+            resetForm();
+        }
+
+        function triggerFileInput(slot) {
+            if (slot === 'slot1') document.getElementById('fileInput1').click();
+            else document.getElementById('fileInput2').click();
+        }
+
+        // Capture Document-Wide Global Paste (Ctrl+V) listener inside active modal
+        document.addEventListener('paste', function (e) {
+            const modal = document.getElementById('adminControlCenter');
+            if (modal.style.display !== 'flex') return;
+
+            // Detect active text input focus to avoid hijacking normal typing
+            if (document.activeElement.tagName === 'INPUT' && document.activeElement.type === 'text') {
+                return;
+            }
+
+            const items = (e.clipboardData || e.originalEvent.clipboardData).items;
+            let filePasted = false;
+
+            for (let item of items) {
+                if (item.type.indexOf("image") === 0) {
+                    const blob = item.getAsFile();
+                    // Assign to Slot 1 if empty, else Slot 2
+                    if (!clipboardImages.slot1) {
+                        compressAndProcess(blob, 'slot1');
+                    } else {
+                        compressAndProcess(blob, 'slot2');
+                    }
+                    filePasted = true;
+                    break;
+                }
+            }
+            if (filePasted) {
+                e.preventDefault();
+            }
+        });
+
+        function handleDragOver(e) {
+            e.preventDefault();
+            e.currentTarget.classList.add('dragover');
+        }
+
+        function handleDragLeave(e) {
+            e.currentTarget.classList.remove('dragover');
+        }
+
+        function handleDrop(e, slot) {
+            e.preventDefault();
+            e.currentTarget.classList.remove('dragover');
+            const files = e.dataTransfer.files;
+            if (files.length > 0) {
+                compressAndProcess(files[0], slot);
+            }
+        }
+
+        function handleFileSelect(e, slot) {
+            const files = e.target.files;
+            if (files.length > 0) {
+                compressAndProcess(files[0], slot);
+            }
+        }
+
+        function handleProductInflow(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('pName').value;
+            const price = document.getElementById('pPrice').value;
+            const category = document.getElementById('pCategory').value;
+            const url1 = document.getElementById('pUrl1').value;
+            const url2 = document.getElementById('pUrl2').value;
+
+            // Final fallback resolution
+            const resolvedImg1 = clipboardImages.slot1 || url1 || 'https://placehold.co/400x300/101a30/00ff9f?text=Placeholder+Slot+1';
+            const resolvedImg2 = clipboardImages.slot2 || url2 || 'https://placehold.co/400x300/101a30/00ff9f?text=Placeholder+Slot+2';
+
+            const newProduct = {
+                id: Date.now(),
+                name,
+                category,
+                price,
+                image1: resolvedImg1,
+                image2: resolvedImg2
+            };
+
+            databaseInventory.push(newProduct);
+            localStorage.setItem('laxmi_digital_store', JSON.stringify(databaseInventory));
+            
+            notifySystem('Product securely committed to local inventory database!');
+            closeAdminModal();
+            filterAndRender();
+        }
+
+        // Custom Elegant Confirm Action Verification Dialog
+        function eraseStockItem(id) {
+            const modal = document.getElementById('systemConfirmModal');
+            const btnYes = document.getElementById('btnConfirmYes');
+            const btnNo = document.getElementById('btnConfirmNo');
+
+            modal.style.display = 'flex';
+
+            btnYes.onclick = function() {
+                databaseInventory = databaseInventory.filter(item => item.id !== id);
+                localStorage.setItem('laxmi_digital_store', JSON.stringify(databaseInventory));
+                notifySystem('Component deleted from database matrix.');
+                filterAndRender();
+                modal.style.display = 'none';
+            };
+
+            btnNo.onclick = function() {
+                modal.style.display = 'none';
+            };
+        }
+
+        function resetForm() {
+            document.getElementById('productForm').reset();
+            clipboardImages = { slot1: null, slot2: null };
+            document.getElementById('preview1').style.display = 'none';
+            document.getElementById('preview2').style.display = 'none';
+        }
+
+        // Initialize on system startup
+        window.onload = initializeStore;
+    </script>
+</body>
+</html>
+```
+eof
+
+---
+
+### 🚀 Naye Custom Data Entry Ko Use Kaise Karein?
+
+1. Sabse upar top header me aapko **"Open Admin Ingestion Panel"** naam ka glowing border button milega, uspar click karein.
+2. Ab saaman ka Naam, Price aur Category select kijiye.
+3. **Image Paste (Ctrl+V) Logic:**
+   * Aap Google se, camera folder se, ya paint tool se kisi bhi photo ko select karke `Ctrl+C` (Copy) karein.
+   * Phir website control panel me aakar kisi bhi input field ke bahar click karke seedhe **`Ctrl+V` (Paste)** daba dein, photo automatically **Image Slot 1** me load ho jayegi!
+   * Agar aap dusri photo paste karenge, toh aur automatic **Image Slot 2** me chali jayegi.
+   * Aap normal **drag-and-drop** ya **click karke upload** bhi kar sakte hain!
+4. **Commit to Stock** par click karte hi aapka saaman active database me save ho jayega aur filter tabs (Fridges, AC Units etc.) me real-time dikhne lagega.
+
+Aap upar diye gaye live preview me is dynamic feature ko test kijiye, naye items add kariye, aur dekhiye yeh kitna smooth aur responsive hai!
